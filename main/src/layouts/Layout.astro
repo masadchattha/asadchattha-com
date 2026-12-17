@@ -11,8 +11,8 @@ interface Props {
 }
 
 const {
-  title = 'Muhammad Asad — Senior iOS Engineer',
-  description = 'Senior iOS Engineer with 16 apps on the App Store. Swift, SwiftUI, Screen Time API, HealthKit, StoreKit 2, on-device machine learning, AR, and blockchain dApps. MVP specialist for startups and product teams.',
+  title = 'Muhammad Asad — Freelance Senior iOS Engineer, 20 Apps Shipped',
+  description = 'Freelance senior iOS engineer with 20 apps on the App Store. Swift, SwiftUI, Screen Time API, HealthKit, StoreKit 2, on-device AI. Android too. I take founders from idea to a v1 that ships.',
   path = '/',
   noindex = false,
   schema,
@@ -28,9 +28,15 @@ const personSchema = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: 'Muhammad Asad',
+  // Local documents and older profiles use the family name, so engines should merge both.
+  alternateName: ['Muhammad Asad Chattha', 'Asad Chattha'],
   jobTitle: 'Senior iOS Engineer',
   url: 'https://asadchattha.com',
+  image: 'https://asadchattha.com/og.png',
+  address: { '@type': 'PostalAddress', addressLocality: 'Lahore', addressCountry: 'PK' },
+  alumniOf: { '@type': 'CollegeOrUniversity', name: 'University of Gujrat' },
   sameAs: [
+    'https://www.upwork.com/freelancers/~0182bbd17a0cb63642',
     'https://github.com/masadchattha',
     'https://www.linkedin.com/in/masadchattha/',
     'https://x.com/masadchattha',
@@ -47,6 +53,7 @@ const personSchema = JSON.stringify({
     'MapKit', 'Core NFC', 'Bluetooth LE', 'Tap to Pay', 'Apple Pay', 'Fintech',
     'AVFoundation', 'Media Playback', 'Core Motion', 'Fitness Apps',
     'Mobile App Performance', 'User Retention', 'MVP Development',
+    'Android Development', 'Kotlin', 'Flutter',
   ],
 });
 ---
@@ -62,6 +69,7 @@ const personSchema = JSON.stringify({
     <meta name="theme-color" content="#0f172a" />
     <meta name="generator" content={Astro.generator} />
     <meta name="description" content={description} />
+    <meta name="msvalidate.01" content="7983B5184467ADA8EE9E5DA1EEBD4428" />
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="canonical" href={canonical} />

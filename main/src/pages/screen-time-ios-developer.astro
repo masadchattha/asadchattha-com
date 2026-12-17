@@ -59,9 +59,24 @@ const apps = [
     url: 'https://apps.apple.com/us/app/shelly-screen-time-control/id6757734582',
   },
   {
+    name: 'Ebadah',
+    what: 'Islamic app blocker where prayer, Quran and dhikr earn screen time back. Live on the App Store and Google Play; I worked on both the iOS and the Android builds.',
+    url: 'https://apps.apple.com/us/app/ebadah-islamic-app-blocker/id6780715486',
+  },
+  {
+    name: 'DisConnect',
+    what: 'Block the apps that eat your day, start a session, and earn points for the time you stay off. I rebuilt it in SwiftUI.',
+    url: 'https://apps.apple.com/us/app/disconnect/id6782908848',
+  },
+  {
     name: 'Block',
     what: 'Tap the phone on a physical NFC tag and the distracting apps disappear. Tap again to bring them back. Core NFC starts the session, Family Controls enforces it.',
     url: 'https://apps.apple.com/app/id6752846663',
+  },
+  {
+    name: 'AppBlock',
+    what: 'An app blocker where exercise earns screen time back, with location-based blocking and a strict mode.',
+    url: 'https://apps.apple.com/us/app/appblock-screen-time-control/id6761748366',
   },
   {
     name: 'Bright Start',
@@ -72,6 +87,27 @@ const apps = [
     name: 'Chapter',
     what: 'Habit replacement. Rather than only blocking, it substitutes the blocked moment with something else and tracks the streak.',
     url: 'https://apps.apple.com/us/app/chapter-replace-a-bad-habit/id6757711400',
+  },
+  {
+    name: 'Athanify',
+    what: 'My own prayer app. Screen Time shields silence distracting apps at prayer times.',
+    url: 'https://apps.apple.com/app/athanify/id6759103699',
+  },
+];
+
+// Verbatim, from Upwork reviews and a public LinkedIn recommendation. Never reword.
+const quotes = [
+  {
+    text: 'Muhammad Asad was excellent, great communication, highly committed to the task and completed it to a great standard',
+    who: 'Upwork client, Family Controls integration, 5.0',
+  },
+  {
+    text: 'Great guy. He tries to understand all the necessary requirements to be on the same page with the client. He delivered results very quickly—faster than expected!',
+    who: 'Upwork client, Screen Time API job, 5.0',
+  },
+  {
+    text: 'I needed someone I could fully trust with the build, and Asad handled everything on both the iOS and Android versions.',
+    who: 'Ebad Qazi, founder of Ebadah, LinkedIn recommendation',
   },
 ];
 
@@ -86,7 +122,7 @@ const faqs = [
   },
   {
     q: 'Does this work on Android too?',
-    a: 'Not with these frameworks. Screen Time is Apple-only. Android has its own APIs with different rules and a different permission model. If you need both, they are two builds, and pretending otherwise is how timelines slip.',
+    a: 'Not with these frameworks. Screen Time is Apple-only, and Android blocks apps through its own APIs with a different permission model. So it is two builds, but it does not have to be two developers. On Ebadah I worked on both: the iOS Screen Time side and a native Kotlin blocking layer on Android.',
   },
   {
     q: 'Why does my shield sometimes appear late?',
@@ -96,17 +132,23 @@ const faqs = [
     q: 'Can you fix an existing Screen Time app rather than build a new one?',
     a: 'Yes, and that is most of the work people bring me. Shields not firing, monitors dying after reboot, an entitlement request that keeps getting refused, or a rejection at review. A fixed-scope diagnosis first is usually cheaper for you than an open-ended engagement.',
   },
+  {
+    q: 'How do we start?',
+    a: 'Email me or book a call with what you are building and where it is stuck. For a new app I scope a v1 first; for an existing one, a fixed-scope diagnosis. I work remotely from Lahore, Pakistan (UTC+5), directly or through Upwork.',
+  },
 ];
 ---
 
 <Capability
-  title="iOS Screen Time & Family Controls Developer — Muhammad Asad"
-  description="Freelance iOS engineer specialising in the Screen Time API: Family Controls, ManagedSettings, DeviceActivityMonitor and ShieldConfiguration. Six approved entitlements and four shipped App Store apps."
+  title="Screen Time API & Family Controls Developer for Hire — Muhammad Asad"
+  description="Freelance developer for Screen Time API apps: Family Controls, ManagedSettings, DeviceActivityMonitor and custom shields. Eight apps built, six entitlement approvals, Android too."
   path="/screen-time-ios-developer/"
   crumb="Screen Time & Family Controls"
   h1="iOS Screen Time & Family Controls Developer"
-  lede="I build app-blocking and digital wellbeing apps on Apple's Screen Time API. Six Family Controls entitlements approved by Apple, and shipped apps using ManagedSettings, DeviceActivityMonitor and custom shields."
+  lede="I build app blockers and digital wellbeing apps on Apple's Screen Time API. Eight apps so far, six Family Controls entitlements approved by Apple, and the Android side too when you need both stores."
   sections={sections}
   apps={apps}
+  quotes={quotes}
   faqs={faqs}
+  serviceType="Screen Time API and Family Controls app development"
 />

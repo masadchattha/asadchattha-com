@@ -12,6 +12,8 @@ import Layout from './Layout.astro';
 
 interface Faq { q: string; a: string }
 interface App { name: string; what: string; url?: string }
+/** Verbatim client words only. `who` names the source so a reader can check it. */
+interface Quote { text: string; who: string }
 
 interface Props {
   title: string;
@@ -23,11 +25,26 @@ interface Props {
   sections: { heading: string; body: string[] }[];
   apps: App[];
   faqs: Faq[];
+  quotes?: Quote[];
+  /** Emits Service schema so the page reads as an offer, not only an article. */
+  serviceType?: string;
 }
 
-const { title, description, path, h1, lede, crumb, sections, apps, faqs } = Astro.props;
+const { title, description, path, h1, lede, crumb, sections, apps, faqs, quotes = [], serviceType } = Astro.props;
+
+const serviceSchema = serviceType
+  ? [{
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      serviceType,
+      url: `https://asadchattha.com${path}`,
+      areaServed: 'Worldwide',
+      provider: { '@type': 'Person', name: 'Muhammad Asad', url: 'https://asadchattha.com' },
+    }]
+  : [];
 
 const schema = JSON.stringify([
+  ...serviceSchema,
   {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -85,6 +102,20 @@ const schema = JSON.stringify([
           ))}
         </ul>
       </section>
+
+      {quotes.length > 0 && (
+        <section class="mt-14">
+          <h2 class="text-xl font-semibold tracking-tight text-slate-200">What clients said</h2>
+          <div class="mt-6 space-y-6">
+            {quotes.map((q) => (
+              <figure class="border-l-2 border-teal-300/40 pl-5">
+                <blockquote class="leading-relaxed text-slate-300">“{q.text}”</blockquote>
+                <figcaption class="mt-2 text-sm text-slate-500">{q.who}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section class="mt-14">
         <h2 class="text-xl font-semibold tracking-tight text-slate-200">Questions people actually ask</h2>
