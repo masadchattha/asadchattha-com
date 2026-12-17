@@ -23,7 +23,10 @@
   #
   # The command runs in the base directory (main/), so the paths are relative to it. Written from the repo
   # root ("main archives netlify.toml") they matched nothing and every deploy was skipped.
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ../archives ../netlify.toml"
+  #
+  # With no build cache (it expires after weeks without a deploy) CACHED_COMMIT_REF is empty or equals
+  # COMMIT_REF, so the diff saw nothing and skipped real changes. The guards make that case build.
+  ignore = "[ -n \"$CACHED_COMMIT_REF\" ] && [ \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" ] && git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ../archives ../netlify.toml"
 
 [build.environment]
   NODE_VERSION = "20"
