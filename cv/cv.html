@@ -41,7 +41,7 @@
   .role .co { color: #0f172a; font-weight: 700; }
   .dates { font-size: 7.6pt; color: #64748b; font-weight: 500; margin-left: 2px; }
   ul { list-style: none; margin-top: 1.6mm; }
-  li { position: relative; padding-left: 3.4mm; margin-bottom: 0.9mm; color: #334155; }
+  li { position: relative; padding-left: 3.4mm; margin-bottom: 0.9mm; color: #334155; break-inside: avoid; }
   li::before { content: ""; position: absolute; left: 0; top: 1.3mm; width: 1.3mm; height: 1.3mm; border-radius: 50%; background: #334155; }
   b, strong { font-weight: 600; color: #0f172a; }
   .stack { font-size: 7.7pt; color: #64748b; margin-top: 1.4mm; }
@@ -59,7 +59,7 @@
   <div class="head">
     <div>
       <h1>Muhammad Asad</h1>
-      <p class="tagline">Senior iOS Engineer. 20 apps shipped to the App Store across Screen Time, health, fintech, maps, and on-device AI.</p>
+      <p class="tagline">Senior iOS Engineer, Android too (Kotlin, Flutter). 20 apps shipped to the App Store across health, fintech, maps, on-device AI, and Screen Time.</p>
     </div>
     <div class="contact">
       <div><a href="mailto:m.asad.chatthaa@gmail.com">m.asad.chatthaa@gmail.com</a></div>
@@ -84,15 +84,25 @@
           <li>Built the Screen Time and Family Controls engines behind Block, Bright Start, and Chapter, including NFC-triggered focus lockdowns and shield configuration UI.</li>
           <li>Ship HiiKER, a hiking maps app serving 130,000+ trails with offline tile caching and Mountain Rescue Team integrations.</li>
           <li>Ship Focus Bear, an ADHD productivity app with Apple Watch complications and HealthKit sync across iPhone, iPad, and Watch.</li>
-          <li>Built Votari, blockchain election infrastructure on Bitcoin SV with on-device KYC for face matching and e-Passport NFC, and Merkle-tree ballot proofs at 100,000+ ballot scale.</li>
+          <li>Built Votari, blockchain election infrastructure on Bitcoin SV with on-device KYC (face match, e-Passport NFC) and Merkle-tree proofs for 100,000+ ballots.</li>
         </ul>
-        <p class="stack">Swift · SwiftUI · Objective-C · UIKit · C++ · Family Controls · MapKit · Core NFC · Bitcoin SV · CoreML · StoreKit 2</p>
+        <p class="stack">Swift · SwiftUI · Objective-C · UIKit · C++ · Family Controls · MapKit · Core NFC · Bitcoin SV · CoreML · StoreKit 2 · TypeScript · Go</p>
+      </div>
+
+      <div class="job">
+        <div class="role">Senior Mobile Engineer (iOS &amp; Android) · <span class="co">Freelance</span> <span class="dates">Sep 2025 — Present</span></div>
+        <ul>
+          <li>Launched Ebadah on iOS and Android: a Flutter app with a native Kotlin blocking layer.</li>
+          <li>Rebuilt DisConnect in SwiftUI, an app blocker that rewards time off the phone.</li>
+          <li>Top Rated on Upwork, 100% Job Success: Family Controls work and a 413-hour SwiftUI app.</li>
+        </ul>
+        <p class="stack">Swift · SwiftUI · Kotlin · Flutter · Family Controls · Supabase · RevenueCat · PostHog</p>
       </div>
 
       <div class="job">
         <div class="role">iOS Engineer · <span class="co">Coder Crew LLC</span> <span class="dates">Apr — Oct 2023</span></div>
         <ul>
-              <li>Shipped Going Solo, a social travel app with real-time chat and location-based matching.</li>
+              <li>Shipped Going Solo, a social travel app with live chat and location matching.</li>
         </ul>
         <p class="stack">Swift · UIKit · Firebase · CoreLocation</p>
       </div>
@@ -110,7 +120,7 @@
       <div class="job">
         <div class="role">iOS Developer · <span class="co">Elentra Tech</span> <span class="dates">2020 — 2021</span></div>
         <ul>
-          <li>First production role. Shipped client apps end to end, from architecture and Core Data through App Store submission.</li>
+          <li>First production role: shipped client apps end to end to the App Store.</li>
         </ul>
         <p class="stack">Swift · UIKit · Core Data · Firebase</p>
       </div>
@@ -119,8 +129,6 @@
       <div class="rule"></div>
       <ul>
         <li><b>20 apps</b> shipped to the App Store for clients in the US, Canada, Ireland, UK, and Australia.</li>
-        <li><b>130,000+ trails</b> served through HiiKER, with Mountain Rescue Team integrations across Ireland, the UK, and the US.</li>
-        <li><b>100,000+ ballot</b> capacity in Votari, blockchain election infrastructure with on-device KYC.</li>
         <li><b>Screen Time and Family Controls</b> work across ten apps (nine live on the App Store), with six entitlement approvals from Apple.</li>
         <li>Built and shipped <b>IDVKit</b>, my own open-source iOS KYC SDK. On-device face matching with a local ML model and Apple Vision, plus Core NFC reading of e-Passport identity documents. Runs fully offline with no third-party service.</li>
         <li>Published a <b>243-page book</b> on Apple Books and contribute to <b>SwifterSwift</b>, 14.9K stars.</li>
@@ -131,10 +139,10 @@
       <section>
         <h2>Skills</h2>
         <div class="rule"></div>
-        <div class="sk"><h3>Languages</h3><p>Swift, Objective-C, C++, SwiftUI, UIKit, SQL</p></div>
+        <div class="sk"><h3>Languages</h3><p>Swift, SwiftUI, UIKit, Objective-C, Kotlin, Flutter (Dart), TypeScript, Go, C++, SQL</p></div>
         <div class="sk"><h3>Apple Frameworks</h3><p>Screen Time, Family Controls, DeviceActivityMonitor, HealthKit, MapKit, Core NFC, ARKit, CoreML, Vision, AVFoundation, Core Motion, WidgetKit, Live Activities, Core Data</p></div>
         <div class="sk"><h3>Payments</h3><p>StoreKit 2, Apple Pay, Tap to Pay, RevenueCat, Superwall, Adapty, Stripe</p></div>
-        <div class="sk"><h3>Backend &amp; AI</h3><p>Supabase, Firebase, PostgreSQL, REST, OpenAI, on-device LLMs, RAG</p></div>
+        <div class="sk"><h3>Backend &amp; AI</h3><p>Supabase, Firebase, PostgreSQL, Neon, Vercel, Next.js, REST, OpenAI, on-device LLMs, RAG</p></div>
         <div class="sk"><h3>Tooling</h3><p>Claude Code, MCP integrations, Xcode Cloud, Fastlane, TestFlight, Proxyman, Instruments</p></div>
       </section>
 
