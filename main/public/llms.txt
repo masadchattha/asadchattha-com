@@ -19,15 +19,23 @@ Not one niche. The work spans:
   approved by Apple by hand six times. NFC-triggered lockdowns. Android app
   blocking in native Kotlin. Details:
   https://asadchattha.com/screen-time-ios-developer/
-- **Health and fitness**: HealthKit, Apple Watch, workout and habit engines
+- **Health and fitness**: HealthKit, Apple Watch, workout and habit engines. Details:
+  https://asadchattha.com/healthkit-ios-developer/
 - **Payments**: StoreKit 2, RevenueCat, Superwall, Adapty, Apple Pay, Stripe,
-  Tap to Pay, subscription paywalls that reconcile against the receipt
+  Tap to Pay, subscription paywalls that reconcile against the receipt. Details:
+  https://asadchattha.com/fintech-ios-developer/
 - **Offline mapping**: MapKit and CoreLocation, cached tiles serving 130,000+
   trails where there is no signal (HiiKER)
 - **Encrypted messaging and VoIP**: HIPAA and GDPR, RSA 4096, CallKit (Pryvate)
 - **Blockchain**: election infrastructure on Bitcoin SV, biometric passports
   read on device over NFC, Merkle-tree ballot verification, 100,000+ ballots
   (Votari)
+- **On-device AI**: Core ML, Vision, local language models with retrieval, e-passport
+  NFC and face matching with no server (IDVKit, open source). Details:
+  https://asadchattha.com/on-device-ai-ios-developer/
+- **iOS and Android for founders**: idea to first version on both stores, native
+  Kotlin or Flutter on the Android side. Details:
+  https://asadchattha.com/ios-android-developer-for-founders/
 - **On-device machine learning**: Core ML and Vision, face match, liveness,
   document capture, plant and skin diagnosis
 - **AR**: ARKit, including a qibla that places a prayer mat on the floor

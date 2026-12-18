@@ -1,0 +1,106 @@
+---
+import Capability from '../layouts/Capability.astro';
+
+const sections = [
+  {
+    heading: 'Why run the model on the phone',
+    body: [
+      `On-device AI means the data never leaves the device, the feature works offline, and there is no
+       per-request bill. For identity documents, health records and anything a user would not want
+       uploaded, it is often the only design that passes a privacy review.`,
+      `The price is real engineering: model size, memory limits, battery and heat, and the awkward fact that
+       you cannot patch a model on the server. The work is choosing the smallest model that does the job and
+       fitting it into the app so it feels instant.`,
+    ],
+  },
+  {
+    heading: 'What I have shipped',
+    body: [
+      `<strong class="text-slate-300">Identity checks.</strong> IDVKit, my open-source SDK, reads e-passport chips over NFC, scans the
+       machine-readable zone with Vision, matches faces with a Core ML model and checks liveness, all without a server.`,
+      `<strong class="text-slate-300">Local language models with retrieval.</strong> A plant care app that runs an on-device language
+       model with retrieval over its own knowledge, and Vision-based leaf analysis, fully offline.`,
+      `<strong class="text-slate-300">Document and image understanding.</strong> Vision text recognition that reads bloodwork reports
+       in a health tracker, and a Core ML and camera pipeline in a sunlight app.`,
+    ],
+  },
+  {
+    heading: 'AI APIs when on-device is not enough',
+    body: [
+      `Some features need a large hosted model. I integrate the OpenAI, Anthropic and Gemini APIs, with streaming
+       responses, retries and a clear fallback when the network drops. The rule is to keep sensitive inputs
+       on the device and send only what the feature genuinely needs.`,
+      `I also build with AI every day. I use Claude Code for scaffolding, tests and release work, working from specs I write, and I
+       review every line before it ships.`,
+    ],
+  },
+];
+
+const apps = [
+  {
+    name: 'IDVKit',
+    what: 'Open-source iOS SDK. e-Passport NFC, MRZ scanning with Vision, Core ML face matching and liveness. 100% on-device.',
+    url: 'https://github.com/masadchattha/IDVKit',
+  },
+  {
+    name: 'Plant Health',
+    what: 'On-device language model with retrieval and Vision leaf analysis, working offline.',
+    url: 'https://apps.apple.com/app/id6763390612',
+  },
+  {
+    name: 'Votari',
+    what: 'On-device face matching and passport verification for KYC in an election app.',
+    url: 'https://apps.apple.com/us/app/votari/id6748386729',
+  },
+  {
+    name: 'Peptify',
+    what: 'Vision text recognition that scans bloodwork, with data kept on the device.',
+    url: 'https://apps.apple.com/us/app/peptify-peptide-tracker/id6760272148',
+  },
+  {
+    name: 'Bright Start',
+    what: 'Core ML and the camera confirm real daylight before screen limits lift.',
+    url: 'https://apps.apple.com/app/id6745139907',
+  },
+];
+
+const quotes = [
+  {
+    text: 'Asad is so knowledgable and has helped me so much. I will be using his help in the future without a doubt. Do not hesitate to hire him.',
+    who: 'Upwork client, SwiftUI and WebRTC app, 413 hours, 5.0',
+  },
+];
+
+const faqs = [
+  {
+    q: 'Core ML or a hosted model?',
+    a: 'Core ML when the data is private, the task is narrow (classify, detect, match, read) and you need it offline. A hosted model when the task is open-ended language or reasoning. Many products use both, with the on-device model deciding what is safe to send.',
+  },
+  {
+    q: 'Can an LLM really run on an iPhone?',
+    a: 'Small ones, yes. A quantised model of a few billion parameters can run on recent iPhones, within memory and battery limits. It suits focused tasks with retrieval over your own content, not a general chatbot.',
+  },
+  {
+    q: 'Can you add AI features to an existing app?',
+    a: 'Yes. The first step is usually a short feasibility check on model size, speed and data privacy, before any build. If a feature is not realistic on a phone, I will say so.',
+  },
+  {
+    q: 'Do you train the models?',
+    a: 'My strength is shipping them in apps: converting, optimising, integrating and testing. For custom training I work with the model your team or a data scientist provides, and I am clear about where the line is.',
+  },
+];
+---
+
+<Capability
+  title="On-Device AI iOS Developer for Hire: Core ML, Vision, Local LLMs — Muhammad Asad"
+  description="Freelance senior iOS developer for on-device AI: Core ML, Vision, local LLMs with retrieval, e-passport NFC and face matching that never leave the phone. Open-source IDVKit. 20 apps shipped."
+  path="/on-device-ai-ios-developer/"
+  crumb="On-device AI"
+  h1="On-Device AI and Core ML iOS Developer"
+  lede="I put machine learning inside iOS apps so the data stays on the phone: face matching, document scanning, local language models. I also work with hosted AI APIs when a feature needs them."
+  sections={sections}
+  apps={apps}
+  quotes={quotes}
+  faqs={faqs}
+  serviceType="On-device AI and Core ML iOS app development"
+/>

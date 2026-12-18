@@ -1,0 +1,108 @@
+---
+import Capability from '../layouts/Capability.astro';
+
+const sections = [
+  {
+    heading: 'One person who owns the whole first version',
+    body: [
+      `A founder with an idea usually needs the same thing: a real app on real phones, soon, built by someone
+       who will tell them what to cut. I take a product from idea to a first version that ships, on iOS,
+       and on Android when the product needs both stores.`,
+      `Seven of my twenty apps were built solo from first commit to App Store. That means design
+       decisions, architecture, the paywall, analytics, TestFlight, and the review reply when Apple rejects
+       something, all in one head.`,
+    ],
+  },
+  {
+    heading: 'How I work with a non-technical founder',
+    body: [
+      `<strong class="text-slate-300">Scope first.</strong> Before writing code I write down what version one is, what it is not, and
+       what each piece honestly costs in time. Founders tend to appreciate that more than a low number
+       that grows later.`,
+      `<strong class="text-slate-300">Daily visibility.</strong> You see progress every day, in TestFlight builds you can open on your own phone, not in a
+       status report. <strong class="text-slate-300">Plain language.</strong> You get the trade-offs in words you can decide on.`,
+    ],
+  },
+  {
+    heading: 'iOS and Android without two teams',
+    body: [
+      `iOS is my core: Swift, SwiftUI, UIKit and Objective-C. I also build the Android side, in native Kotlin or
+       Flutter, depending on the product. On Ebadah, a Flutter app live on the App Store and Google Play, I worked on
+       both builds, including a native Kotlin layer that blocks apps on Android.`,
+      `Two platforms still means two builds, because the system APIs differ. It does not need to mean two
+       agencies, two invoices and two sets of misunderstandings.`,
+    ],
+  },
+];
+
+const apps = [
+  {
+    name: 'Ebadah',
+    what: 'Islamic app blocker where prayer, Quran and dhikr earn screen time back. Live on the App Store and Google Play. I worked on both the iOS and Android builds.',
+    url: 'https://apps.apple.com/us/app/ebadah-islamic-app-blocker/id6780715486',
+  },
+  {
+    name: 'Athanify',
+    what: 'My own prayer app, built solo from first commit to App Store.',
+    url: 'https://apps.apple.com/app/athanify/id6759103699',
+  },
+  {
+    name: 'DisConnect',
+    what: 'App blocker with sessions and points for time off. I rebuilt it in SwiftUI.',
+    url: 'https://apps.apple.com/us/app/disconnect/id6782908848',
+  },
+  {
+    name: 'Going Solo',
+    what: 'Social travel app with real-time chat and location-based matching.',
+    url: 'https://apps.apple.com/us/app/going-solo-travel-friends/id1671515758',
+  },
+];
+
+const quotes = [
+  {
+    text: 'As a founder who understands tech at a high level but isn’t a developer, I needed someone I could fully trust with the build, and Asad handled everything on both the iOS and Android versions.',
+    who: 'Ebad Qazi, founder of Ebadah, LinkedIn recommendation',
+  },
+  {
+    text: 'He’s quick to respond and always makes sure he understands exactly what you’re trying to build before he starts.',
+    who: 'Ebad Qazi, founder of Ebadah, LinkedIn recommendation',
+  },
+  {
+    text: 'Asad is so knowledgable and has helped me so much. I will be using his help in the future without a doubt. Do not hesitate to hire him.',
+    who: 'Upwork client, SwiftUI and WebRTC app, 413 hours, 5.0',
+  },
+];
+
+const faqs = [
+  {
+    q: 'Native or Flutter for an MVP?',
+    a: 'If the product leans on system features (Screen Time, widgets, NFC, HealthKit), native on each platform is the safer choice. If it is mostly screens and content, Flutter can get two stores out of one codebase faster. I will tell you which side your idea falls on before you commit.',
+  },
+  {
+    q: 'Can you build both the iOS and Android versions?',
+    a: 'Yes. iOS is my core strength and I build the Android side in native Kotlin or Flutter. They are still two builds, but one person owning both avoids the hand-off problems of two vendors.',
+  },
+  {
+    q: 'I am not technical. Is that a problem?',
+    a: 'No. I write scope, risks and options in plain language, and you decide. The founder of Ebadah is not a developer, and that worked well.',
+  },
+  {
+    q: 'How do we start?',
+    a: 'Send a short description of what you want to build and where it is now. I reply with questions and a rough shape of version one. If I am not the right fit, I will say so.',
+  },
+];
+---
+
+<Capability
+  title="iOS and Android App Developer for Founders: MVP to App Store — Muhammad Asad"
+  description="Freelance senior iOS developer who also builds Android (Kotlin, Flutter). Takes founders from idea to a first version on the App Store and Google Play. 20 apps shipped."
+  path="/ios-android-developer-for-founders/"
+  crumb="iOS and Android for founders"
+  h1="iOS and Android App Developer for Founders"
+  lede="I take a founder's idea to a first version that ships, on iOS and, when the product needs it, Android too. Twenty apps shipped, seven of them built solo."
+  sections={sections}
+  apps={apps}
+  quotes={quotes}
+  faqs={faqs}
+  serviceType="Mobile app development for founders, iOS and Android"
+/>

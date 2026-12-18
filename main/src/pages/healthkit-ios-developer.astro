@@ -1,0 +1,101 @@
+---
+import Capability from '../layouts/Capability.astro';
+
+const sections = [
+  {
+    heading: 'Health and fitness apps live or die on the data layer',
+    body: [
+      `HealthKit gives an app access to the most personal data on a phone, so the first decisions are about
+       permission and trust: ask for the least you need, explain it in plain words, and make the app useful when the
+       user says no to part of it. Getting that wrong costs you at App Review and in retention.`,
+      `After permission comes the real work. <strong class="text-slate-300">Background delivery</strong> so data arrives when the
+       app is not open. <strong class="text-slate-300">Queries that stay fast</strong> on years of samples.
+       <strong class="text-slate-300">Apple Watch</strong> companions that survive the phone being out of range.
+       <strong class="text-slate-300">Widgets and Live Activities</strong> that show the number people actually check.`,
+    ],
+  },
+  {
+    heading: 'What I have built on HealthKit',
+    body: [
+      `A focus and ADHD routine app on iPhone, iPad and Apple Watch, with HealthKit and watch complications.
+       A morning-sunlight app that uses the camera and light sensor with Core ML, and HealthKit,
+       to confirm real daylight before it lifts a screen limit. A health tracker with dose logging, vial inventory and a Vision-based
+       scanner for bloodwork, kept on the device so nothing is uploaded.`,
+      `For a hiking app serving over 130,000 trails, I worked on the iPhone side and the Apple Watch
+       experience, including offline maps for people who have no signal.`,
+    ],
+  },
+  {
+    heading: 'Privacy is the feature',
+    body: [
+      `Medical-style data is where "no cloud sync" is a selling point. I design these apps so the sensitive
+       data stays on the device by default, uses on-device machine learning for scanning and analysis,
+       and sends nothing off the phone unless the user asks for it. It also makes the App Store privacy
+       answers simple and true.`,
+    ],
+  },
+];
+
+const apps = [
+  {
+    name: 'Focus Bear',
+    what: 'ADHD productivity app with habit routines, Apple Watch complications and HealthKit across iPhone, iPad and Apple Watch.',
+    url: 'https://apps.apple.com/us/app/focus-bear/id1673296334',
+  },
+  {
+    name: 'Bright Start',
+    what: 'Morning sunlight app: Core ML and the camera confirm daylight exposure, with HealthKit, before screen limits lift.',
+    url: 'https://apps.apple.com/app/id6745139907',
+  },
+  {
+    name: 'Peptify',
+    what: 'On-device tracker for dose logging, vial inventory and body composition. Vision scans bloodwork. No cloud sync.',
+    url: 'https://apps.apple.com/us/app/peptify-peptide-tracker/id6760272148',
+  },
+  {
+    name: 'HiiKER',
+    what: 'Hiking maps for 130,000+ trails with offline tiles and an Apple Watch experience.',
+    url: 'https://apps.apple.com/us/app/hiiker-the-hiking-maps-app/id1470810597',
+  },
+];
+
+const quotes = [
+  {
+    text: 'Great guy. He tries to understand all the necessary requirements to be on the same page with the client. He delivered results very quickly—faster than expected!',
+    who: 'Upwork client, iOS app job, 5.0',
+  },
+];
+
+const faqs = [
+  {
+    q: 'Can you add HealthKit to an existing app?',
+    a: 'Yes. The usual path is a short scoping pass on which data types you really need, then authorisation, reads or writes, and background delivery if the app has to react when it is closed. The permission wording and privacy answers are part of the job, because they decide whether App Review passes the first time.',
+  },
+  {
+    q: 'Do you build Apple Watch apps?',
+    a: 'Yes, as companions to an iPhone app: complications, quick actions and workout or focus sessions. I have worked on watch experiences in a productivity app and a hiking app.',
+  },
+  {
+    q: 'Can health data stay on the device?',
+    a: 'Yes, and for sensitive data it is often the better design. Storage, analysis and even document scanning can run locally with Core Data or SwiftData, Vision and Core ML, so there is nothing to leak from a server.',
+  },
+  {
+    q: 'Is a medical or health-claims app harder to get approved?',
+    a: 'It gets more scrutiny. The key is not claiming to diagnose or treat, describing the app as a tracker or a log, and being exact in the review notes about what it does and does not do.',
+  },
+];
+---
+
+<Capability
+  title="HealthKit iOS Developer for Hire: Apple Watch, Fitness, Health Apps — Muhammad Asad"
+  description="Freelance senior iOS developer for health and fitness apps: HealthKit, Apple Watch, background delivery, Core ML and privacy-first on-device data. 20 apps shipped."
+  path="/healthkit-ios-developer/"
+  crumb="HealthKit and fitness"
+  h1="HealthKit, Apple Watch and Fitness iOS Developer"
+  lede="I build health, fitness and focus apps on HealthKit and Apple Watch, with the sensitive data kept on the device. Four of my shipped apps are in this space."
+  sections={sections}
+  apps={apps}
+  quotes={quotes}
+  faqs={faqs}
+  serviceType="HealthKit and fitness iOS app development"
+/>

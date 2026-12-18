@@ -1,0 +1,127 @@
+---
+import Capability from '../layouts/Capability.astro';
+
+// Only work that is publicly verifiable goes here. Tap to Pay is described as
+// built, not shipped: it was a feature for a client whose live status is unknown.
+const sections = [
+  {
+    heading: 'What fintech on iOS actually involves',
+    body: [
+      `Money screens have a short list of ways to go wrong: a purchase that is charged but never
+       unlocks, a subscription that shows as expired for a paying user, a payment sheet that fails
+       silently on one card type, a receipt that is trusted on the device instead of verified.
+       Most of the job is closing those gaps before real users find them.`,
+      `I work across the three layers a paid app needs. <strong class="text-slate-300">In-app purchases and subscriptions</strong>
+       with StoreKit 2, RevenueCat and Superwall. <strong class="text-slate-300">Card and wallet payments</strong> with Apple Pay and Stripe.
+       <strong class="text-slate-300">Money-adjacent identity</strong>, such as on-device passport and face checks, where the app has to
+       prove who someone is without sending their documents to a server.`,
+    ],
+  },
+  {
+    heading: 'Subscriptions and paywalls',
+    body: [
+      `A paywall is a product feature and an engineering problem at the same time. The product side is
+       what to show and when. The engineering side is the transaction listener that must be running
+       from launch, the entitlement cache that has to survive being offline, restore purchases that
+       works the first time, and grace periods and billing retries that do not lock out a paying customer.`,
+      `I have wired StoreKit 2, RevenueCat and Superwall into shipped apps, including a Superwall paywall
+       on a health tracker. When a client already has a paywall that leaks revenue or support tickets,
+       auditing it is usually a shorter job than rebuilding it.`,
+    ],
+  },
+  {
+    heading: 'Cards, Apple Pay and Tap to Pay',
+    body: [
+      `On a business calling app I worked with Stripe and Apple Pay. I have also implemented
+       a Tap to Pay on iPhone feature for a client, which comes with its own Apple entitlement and
+       certification steps that are worth knowing before you plan a timeline.`,
+      `The rule I follow: never handle raw card data in your own code, test the failure paths
+       (declined, 3-D Secure, cancelled mid-sheet) as carefully as the success path, and make every
+       payment screen explain what happened in plain language.`,
+    ],
+  },
+  {
+    heading: 'Identity checks that stay on the phone',
+    body: [
+      `IDVKit is my open-source identity verification SDK for iOS. It reads the chip in an e-passport
+       over NFC, scans the machine-readable zone with Vision, matches the face on the document to a
+       live selfie with a Core ML model, and checks liveness. All of it runs on the device with no
+       API keys and no server, so the document never leaves the phone.`,
+      `The same on-device approach was used for know-your-customer checks in a blockchain voting app on
+       Bitcoin SV, where ballots had to be signed and provable at a scale of 100,000 or more.`,
+    ],
+  },
+];
+
+const apps = [
+  {
+    name: 'Officetree',
+    what: 'Business phone system with VoIP and SIP calling. Stripe and Apple Pay.',
+    url: 'https://apps.apple.com/us/app/id6444354321',
+  },
+  {
+    name: 'Peptify',
+    what: 'Health tracker with a Superwall paywall and Vision-based bloodwork scanning.',
+    url: 'https://apps.apple.com/us/app/peptify-peptide-tracker/id6760272148',
+  },
+  {
+    name: 'Athanify',
+    what: 'My own prayer app. Subscriptions with StoreKit 2, built and shipped solo.',
+    url: 'https://apps.apple.com/app/athanify/id6759103699',
+  },
+  {
+    name: 'Votari',
+    what: 'Election infrastructure on Bitcoin SV with on-device KYC, passport verification and Merkle-tree ballot proofs.',
+    url: 'https://apps.apple.com/us/app/votari/id6748386729',
+  },
+  {
+    name: 'IDVKit',
+    what: 'Open-source SDK: e-passport NFC, MRZ scanning, face match and liveness, fully on-device.',
+    url: 'https://github.com/masadchattha/IDVKit',
+  },
+];
+
+const quotes = [
+  {
+    text: 'His technical skills are genuinely impressive. He fixed a bug that I could not work out or vibe code my way through, and his changes got my app over the line.',
+    who: 'Upwork client, Family Controls integration, 5.0',
+  },
+  {
+    text: 'Asad is so knowledgable and has helped me so much. I will be using his help in the future without a doubt. Do not hesitate to hire him.',
+    who: 'Upwork client, SwiftUI and WebRTC app, 413 hours, 5.0',
+  },
+];
+
+const faqs = [
+  {
+    q: 'StoreKit 2 or RevenueCat?',
+    a: 'StoreKit 2 alone is fine for one platform, a handful of products and no experiments. RevenueCat earns its fee once you want server-side receipt validation, cross-platform entitlements, or to change prices and offers without shipping a build. I have used both and will tell you which fits before writing any code.',
+  },
+  {
+    q: 'Can you fix a subscription bug in an app I already have?',
+    a: 'Yes. Typical causes are a transaction listener that starts too late, an entitlement cache that is not refreshed, or restore purchases not handling a family-shared or refunded transaction. It usually needs a real device and a sandbox account, and a fixed-scope diagnosis first is cheaper than an open-ended engagement.',
+  },
+  {
+    q: 'Do you handle card data yourself?',
+    a: 'No. Card details go straight to Apple Pay or Stripe and never touch your code or your server. That keeps the app out of the heaviest compliance burden.',
+  },
+  {
+    q: 'Have you built crypto or blockchain features?',
+    a: 'Yes. On Votari I built ballot signing and verification on Bitcoin SV with on-device identity checks. I only take on work I can defend technically, so I will say early if a crypto idea is mostly a regulatory problem.',
+  },
+];
+---
+
+<Capability
+  title="Fintech iOS Developer for Hire: Payments, Subscriptions, StoreKit 2 — Muhammad Asad"
+  description="Freelance senior iOS developer for fintech and payment apps: StoreKit 2, RevenueCat, Superwall, Apple Pay, Stripe, Tap to Pay and on-device identity checks. 20 apps shipped."
+  path="/fintech-ios-developer/"
+  crumb="Fintech and payments"
+  h1="Fintech and Payments iOS Developer"
+  lede="I build the money side of iOS apps: subscriptions and paywalls, Apple Pay and Stripe, and identity checks that run on the phone. Twenty apps shipped, with payments in several of them."
+  sections={sections}
+  apps={apps}
+  quotes={quotes}
+  faqs={faqs}
+  serviceType="Fintech and payments iOS app development"
+/>

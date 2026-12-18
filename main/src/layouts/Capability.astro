@@ -30,6 +30,15 @@ interface Props {
   serviceType?: string;
 }
 
+// Every capability page links to the others, so crawlers and readers can move between them.
+const related = [
+  { href: '/ios-android-developer-for-founders/', label: 'iOS and Android for founders' },
+  { href: '/fintech-ios-developer/', label: 'Fintech and payments' },
+  { href: '/healthkit-ios-developer/', label: 'HealthKit, Apple Watch and fitness' },
+  { href: '/on-device-ai-ios-developer/', label: 'On-device AI and Core ML' },
+  { href: '/screen-time-ios-developer/', label: 'Screen Time API and Family Controls' },
+].filter((r) => r.href !== Astro.props.path);
+
 const { title, description, path, h1, lede, crumb, sections, apps, faqs, quotes = [], serviceType } = Astro.props;
 
 const serviceSchema = serviceType
@@ -128,6 +137,15 @@ const schema = JSON.stringify([
           ))}
         </dl>
       </section>
+
+      <nav class="mt-14" aria-label="Other things I build">
+        <h2 class="text-xl font-semibold tracking-tight text-slate-200">Other work I take on</h2>
+        <ul class="mt-4 space-y-2">
+          {related.map((r) => (
+            <li><a class="font-medium text-teal-300 underline underline-offset-4 hover:text-teal-200" href={r.href}>{r.label}</a></li>
+          ))}
+        </ul>
+      </nav>
 
       <section class="mt-16 rounded-md border border-slate-800 p-6">
         <h2 class="text-xl font-semibold tracking-tight text-slate-200">Working on something like this?</h2>
