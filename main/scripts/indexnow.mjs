@@ -15,6 +15,7 @@
 // which is why this verifies the key resolves BEFORE posting.
 
 import dns from 'node:dns';
+import { readFileSync } from 'node:fs';
 
 // api.indexnow.org advertises AAAA records this network cannot reach, and Node
 // prefers IPv6 by default, so the POST died with EHOSTUNREACH before it left
@@ -26,12 +27,15 @@ const HOST = 'asadchattha.com';
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
 const ENDPOINT = 'https://api.indexnow.org/indexnow';
 
-// Every URL in one batch must share the host above, or the whole batch is
-// rejected. The vN subdomains are different hosts, so they go in their own runs.
-const DEFAULT_URLS = [
-  `https://${HOST}/`,
-  `https://${HOST}/archive/`,
-];
+// The key file lives only on the apex. vN.asadchattha.com/<key>.txt is rewritten into /vN/ and 404s,
+// so subdomain URLs would be rejected: they are skipped here and submitted in Bing Webmaster instead.
+function sitemapUrls() {
+  const xml = readFileSync(new URL('../public/sitemap.xml', import.meta.url), 'utf8');
+  const all = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
+  const skipped = all.filter((u) => new URL(u).host !== HOST);
+  if (skipped.length) console.log(`skipped (not ${HOST}): ${skipped.join(', ')}`);
+  return all.filter((u) => new URL(u).host === HOST);
+}
 
 async function verifyKey() {
   const res = await fetch(KEY_LOCATION);
@@ -55,7 +59,7 @@ async function submit(host, urlList) {
 }
 
 const args = process.argv.slice(2);
-const urls = args.length ? args : DEFAULT_URLS;
+const urls = args.length ? args : sitemapUrls();
 
 await verifyKey();
 

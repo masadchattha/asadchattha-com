@@ -60,3 +60,9 @@
   to = "/v3/:splat"
   status = 200
   force = true
+
+# Old WordPress portfolio URLs still crawled by Google (Search Console lists them as 404).
+[[redirects]]
+  from = "/portfolio-items/*"
+  to = "/archive/"
+  status = 301
