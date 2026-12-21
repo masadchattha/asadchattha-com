@@ -9,10 +9,10 @@ import astrolabeSvg from '../assets/icons/astrolabe.svg?raw';
 // THIS site is the newest version, not v1 — `here: true` marks it.
 // `shot` is the tile screenshot; versions without one render "Coming soon".
 const versions = [
-  { v: 'v1', href: 'https://v1.asadchattha.com', shot: '/images/v1.png', label: 'asadchattha.com version 1 (opens in a new tab)' },
-  { v: 'v2', href: 'https://v2.asadchattha.com', shot: '/images/v2.png', label: 'asadchattha.com version 2 (opens in a new tab)' },
-  { v: 'v3', href: 'https://v3.asadchattha.com', shot: '/images/v3.png', label: 'asadchattha.com version 3 (opens in a new tab)' },
-  { v: 'v4', href: '/', shot: '/images/v4.png', here: true, label: 'asadchattha.com version 4 — you are here' },
+  { v: 'v1', href: 'https://v1.asadchattha.com', shot: '/images/v1.webp', label: 'asadchattha.com version 1 (opens in a new tab)' },
+  { v: 'v2', href: 'https://v2.asadchattha.com', shot: '/images/v2.webp', label: 'asadchattha.com version 2 (opens in a new tab)' },
+  { v: 'v3', href: 'https://v3.asadchattha.com', shot: '/images/v3.webp', label: 'asadchattha.com version 3 (opens in a new tab)' },
+  { v: 'v4', href: '/', shot: '/images/v4.webp', here: true, label: 'asadchattha.com version 4 — you are here' },
 ];
 ---
 
@@ -105,6 +105,11 @@ const versions = [
     height: 84px;
     perspective: 300px;
     animation: tm-float 4s ease-in-out infinite;
+  }
+
+  /* Below lg the dock floats over the reading column, and at 84px it covered the review text */
+  @media (max-width: 1023px) {
+    .tm-astrolabe { width: 56px; height: 56px; }
   }
 
   .tm-astrolabe :global(svg) {
