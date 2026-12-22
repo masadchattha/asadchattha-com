@@ -14,14 +14,14 @@ const sections = [
     ],
   },
   {
-    heading: 'What I have shipped',
+    heading: 'What I have built',
     body: [
       `<strong class="text-slate-300">Identity checks.</strong> IDVKit, my open-source SDK, reads e-passport chips over NFC, scans the
        machine-readable zone with Vision, matches faces with a Core ML model and checks liveness, all without a server.`,
       `<strong class="text-slate-300">Local language models with retrieval.</strong> A plant care app that runs an on-device language
        model with retrieval over its own knowledge, and Vision-based leaf analysis, fully offline.`,
-      `<strong class="text-slate-300">Document and image understanding.</strong> Vision text recognition that reads bloodwork reports
-       in a health tracker, and a Core ML and camera pipeline in a sunlight app.`,
+      `<strong class="text-slate-300">Camera and body pose.</strong> Vision body-pose detection that counts exercise reps on the phone,
+       in a workout tracker not released yet, and a Core ML and camera pipeline that confirms real daylight in a sunlight app.`,
     ],
   },
   {
@@ -51,11 +51,6 @@ const apps = [
     name: 'Votari',
     what: 'On-device face matching and passport verification for KYC in an election app.',
     url: 'https://apps.apple.com/us/app/votari/id6748386729',
-  },
-  {
-    name: 'Peptify',
-    what: 'Vision text recognition that scans bloodwork, with data kept on the device.',
-    url: 'https://apps.apple.com/us/app/peptify-peptide-tracker/id6760272148',
   },
   {
     name: 'Bright Start',
@@ -97,7 +92,7 @@ const faqs = [
   path="/on-device-ai-ios-developer/"
   crumb="On-device AI"
   h1="On-Device AI and Core ML iOS Developer"
-  lede="I put machine learning inside iOS apps so the data stays on the phone: face matching, document scanning, local language models. I also work with hosted AI APIs when a feature needs them."
+  lede="I put machine learning inside iOS apps so the data stays on the phone: face matching, document scanning, body-pose tracking, local language models. I also work with hosted AI APIs when a feature needs them."
   sections={sections}
   apps={apps}
   quotes={quotes}

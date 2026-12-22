@@ -19,8 +19,10 @@ const sections = [
     body: [
       `A focus and ADHD routine app on iPhone, iPad and Apple Watch, with HealthKit and watch complications.
        A morning-sunlight app that uses the camera and light sensor with Core ML, and HealthKit,
-       to confirm real daylight before it lifts a screen limit. A health tracker with dose logging, vial inventory and a Vision-based
-       scanner for bloodwork, kept on the device so nothing is uploaded.`,
+       to confirm real daylight before it lifts a screen limit. A peptide and health tracker, where I built the
+       Apple Health sync and the subscription paywall.`,
+      `A camera workout tracker, not released yet: Vision body-pose detection counts reps on the phone, workouts
+       are saved to HealthKit, and the exercise unlocks apps that Screen Time has blocked.`,
       `For a hiking app serving over 130,000 trails, I worked on the iPhone side and the Apple Watch
        experience, including offline maps for people who have no signal.`,
     ],
@@ -49,7 +51,7 @@ const apps = [
   },
   {
     name: 'Peptify',
-    what: 'On-device tracker for dose logging, vial inventory and body composition. Vision scans bloodwork. No cloud sync.',
+    what: 'Peptide and health tracker on iPhone and Apple Watch. I built its Apple Health sync and Superwall paywall.',
     url: 'https://apps.apple.com/us/app/peptify-peptide-tracker/id6760272148',
   },
   {
@@ -76,6 +78,10 @@ const faqs = [
     a: 'Yes, as companions to an iPhone app: complications, quick actions and workout or focus sessions. I have worked on watch experiences in a productivity app and a hiking app.',
   },
   {
+    q: 'Can you track workouts with the camera?',
+    a: 'Yes. Vision body-pose detection runs on the phone, so reps are counted from the camera with no video uploaded. I have built it with HealthKit workout logging, and with exercise as the way to unlock apps blocked by Screen Time.',
+  },
+  {
     q: 'Can health data stay on the device?',
     a: 'Yes, and for sensitive data it is often the better design. Storage, analysis and even document scanning can run locally with Core Data or SwiftData, Vision and Core ML, so there is nothing to leak from a server.',
   },
@@ -88,11 +94,11 @@ const faqs = [
 
 <Capability
   title="HealthKit iOS Developer for Hire: Apple Watch, Fitness, Health Apps — Muhammad Asad"
-  description="Freelance senior iOS developer for health and fitness apps: HealthKit, Apple Watch, background delivery, Core ML and privacy-first on-device data. 20 apps shipped."
+  description="Freelance senior iOS developer for health and fitness apps: HealthKit, workout tracking, camera rep counting with Vision, Apple Watch and on-device data. 20 apps shipped."
   path="/healthkit-ios-developer/"
   crumb="HealthKit and fitness"
   h1="HealthKit, Apple Watch and Fitness iOS Developer"
-  lede="I build health, fitness and focus apps on HealthKit and Apple Watch, with the sensitive data kept on the device. Four of my shipped apps are in this space."
+  lede="I build health, fitness and focus apps on HealthKit and Apple Watch, from Apple Health sync to camera workout tracking, with the sensitive data kept on the device. Four of my shipped apps are in this space."
   sections={sections}
   apps={apps}
   quotes={quotes}
