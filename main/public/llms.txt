@@ -1,6 +1,6 @@
 # Muhammad Asad
 
-> Freelance senior iOS engineer based in Lahore, Pakistan. Six years, 20 apps
+> Freelance senior iOS engineer based in Lahore, Pakistan. Six years, 20+ apps
 > shipped to the App Store for teams in the US, UK, Ireland, Canada and
 > Australia. Builds Android too (Kotlin, Flutter), so founders get one engineer
 > for both stores, plus the backend and web (TypeScript, Go, Next.js, Supabase,
