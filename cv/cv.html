@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Muhammad Asad — Senior iOS Engineer</title>
+<title>Muhammad Asad, Senior iOS Engineer CV</title>
 <link rel="icon" type="image/svg+xml" href="../main/public/favicon.svg">
 <style>
   @page { size: A4; margin: 0; }
@@ -10,8 +10,9 @@
   body {
     width: 210mm; padding: 0;
     background: #fff; color: #334155;
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
-    font-size: 8.1pt; line-height: 1.32; -webkit-font-smoothing: antialiased;
+    /* Static fonts only: Chrome embeds the system UI font as Type 3 glyphs, which résumé parsers read as broken words. */
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 8.1pt; line-height: 1.32; font-variant-ligatures: none;
   }
   a { color: #334155; text-decoration: none; }
   .page { width: 210mm; height: 297mm; padding: 11mm 12mm 9mm; overflow: hidden; position: relative; }
@@ -27,12 +28,12 @@
   .os a.u, .os .u { font-size: 7.3pt; color: #64748b; }
   .os p { color: #334155; margin-top: 0.5mm; }
   .head { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 5.5mm; }
-  h1 { font-size: 25pt; font-weight: 800; letter-spacing: -1.1px; color: #1e4ed8; line-height: 1; }
-  .tagline { margin-top: 2.5mm; font-size: 8.4pt; color: #334155; max-width: 92mm; line-height: 1.45; }
+  h1 { font-size: 25pt; font-weight: 700; color: #1e4ed8; line-height: 1; }
+  .tagline { margin-top: 2.5mm; font-size: 8.4pt; color: #334155; max-width: 108mm; line-height: 1.45; }
   .contact { text-align: left; color: #334155; font-size: 8.2pt; line-height: 1.65; }
   .contact div { white-space: nowrap; }
   .cols { display: grid; grid-template-columns: 1fr 62mm; gap: 8mm; }
-  h2 { font-size: 11.5pt; font-weight: 700; color: #1e4ed8; margin-bottom: 3.5mm; letter-spacing: -0.2px; }
+  h2 { font-size: 11.5pt; font-weight: 700; color: #1e4ed8; margin-bottom: 3.5mm; }
   .side h2 { margin-top: 0; }
   .side section + section { margin-top: 4.6mm; }
   .job { margin-bottom: 4mm; }
@@ -41,8 +42,9 @@
   .role .co { color: #0f172a; font-weight: 700; }
   .dates { font-size: 7.6pt; color: #64748b; font-weight: 500; margin-left: 2px; }
   ul { list-style: none; margin-top: 1.6mm; }
-  li { position: relative; padding-left: 3.4mm; margin-bottom: 0.9mm; color: #334155; break-inside: avoid; }
-  li::before { content: ""; position: absolute; left: 0; top: 1.3mm; width: 1.3mm; height: 1.3mm; border-radius: 50%; background: #334155; }
+  /* Bullets stay in normal flow: a positioned li paints last, so the PDF text stream put every bullet after the page and detached it from its job. */
+  li { padding-left: 3.4mm; text-indent: -3.4mm; margin-bottom: 0.9mm; color: #334155; break-inside: avoid; }
+  li::before { content: "•"; display: inline-block; width: 3.4mm; text-indent: 0; }
   b, strong { font-weight: 600; color: #0f172a; }
   .stack { font-size: 7.7pt; color: #64748b; margin-top: 1.4mm; }
   .sk { margin-bottom: 2.6mm; }
@@ -59,7 +61,7 @@
   <div class="head">
     <div>
       <h1>Muhammad Asad</h1>
-      <p class="tagline">Senior iOS Engineer, Android too (Kotlin, Flutter). 20 apps shipped to the App Store across health and fitness, fintech, maps, on-device AI, and Screen Time.</p>
+      <p class="tagline">Senior iOS Engineer, Android too (Kotlin, Flutter, React Native). 20+ apps shipped on the App Store and Google Play across health and fitness, fintech, blockchain dApps (Bitcoin SV), maps, on-device AI, and Screen Time.</p>
     </div>
     <div class="contact">
       <div><a href="mailto:m.asad.chatthaa@gmail.com">m.asad.chatthaa@gmail.com</a></div>
@@ -77,8 +79,8 @@
       <div class="rule"></div>
 
       <div class="job">
-        <div class="role">Lead iOS Engineer · <span class="co">o9 Tech</span> <span class="dates">Oct 2025 — Present</span></div>
-        <div class="role" style="margin-top:0.4mm">Senior iOS Engineer <span class="dates">Nov 2023 — Oct 2025</span></div>
+        <div class="role">Lead iOS Engineer, <span class="co">o9 Tech</span> <span class="dates">Oct 2025 - Present</span></div>
+        <div class="role" style="margin-top:0.4mm">Senior iOS Engineer, <span class="co">o9 Tech</span> <span class="dates">Nov 2023 - Oct 2025</span></div>
         <ul>
           <li>Lead iOS development across a portfolio of consumer apps, owning architecture, Core Data, release pipelines, and App Store review.</li>
           <li>Built the Screen Time and Family Controls engines behind Block, Bright Start, and Chapter, including NFC-triggered focus lockdowns and shield configuration UI.</li>
@@ -86,30 +88,30 @@
           <li>Ship Focus Bear, an ADHD productivity app with Apple Watch complications and HealthKit sync across iPhone, iPad, and Watch.</li>
           <li>Built Votari, blockchain election infrastructure on Bitcoin SV with on-device KYC (face match, e-Passport NFC) and Merkle-tree proofs for 100,000+ ballots.</li>
         </ul>
-        <p class="stack">Swift · SwiftUI · Objective-C · UIKit · C++ · Family Controls · MapKit · Core NFC · Bitcoin SV · CoreML · StoreKit 2 · TypeScript · Go</p>
+        <p class="stack">Swift · SwiftUI · Objective-C · UIKit · C++ · Family Controls · MapKit · Core NFC · Bitcoin SV · Core ML · StoreKit 2 · TypeScript · Go</p>
       </div>
 
       <div class="job">
-        <div class="role">Senior Mobile Engineer (iOS &amp; Android) · <span class="co">Freelance</span> <span class="dates">Sep 2025 — Present</span></div>
+        <div class="role">Senior Mobile Engineer (iOS &amp; Android), <span class="co">Freelance</span> <span class="dates">Sep 2025 - Present</span></div>
         <ul>
           <li>Launched Ebadah on iOS and Android: a Flutter app with a native Kotlin blocking layer.</li>
           <li>Rebuilt DisConnect in SwiftUI, an app blocker that rewards time off the phone.</li>
           <li>Built Peptify's Apple Health sync and Superwall paywall (a peptide tracker).</li>
-          <li>Top Rated on Upwork, 100% Job Success: Family Controls work and a 413-hour SwiftUI app.</li>
+          <li>Top Rated on Upwork, 100% Job Success: Family Controls work and a 413-hour SwiftUI and WebRTC app.</li>
         </ul>
-        <p class="stack">Swift · SwiftUI · Kotlin · Flutter · Family Controls · Supabase · RevenueCat · PostHog</p>
+        <p class="stack">Swift · SwiftUI · Kotlin · Flutter · Family Controls · WebRTC · Supabase · RevenueCat · PostHog</p>
       </div>
 
       <div class="job">
-        <div class="role">iOS Engineer · <span class="co">Coder Crew LLC</span> <span class="dates">Apr — Oct 2023</span></div>
+        <div class="role">iOS Engineer, <span class="co">Coder Crew LLC</span> <span class="dates">Apr 2023 - Oct 2023</span></div>
         <ul>
               <li>Shipped Going Solo, a social travel app with live chat and location matching.</li>
         </ul>
-        <p class="stack">Swift · UIKit · Firebase · CoreLocation</p>
+        <p class="stack">Swift · UIKit · Firebase · Core Location</p>
       </div>
 
       <div class="job">
-        <div class="role">iOS Engineer · <span class="co">Pryvate Technologies</span> <span class="dates">Oct 2021 — Mar 2023</span></div>
+        <div class="role">iOS Engineer, <span class="co">Pryvate Technologies</span> <span class="dates">Oct 2021 - Mar 2023</span></div>
         <ul>
           <li>Maintained Pryvate Messenger, an end-to-end encrypted communications app with RSA 4096 and Post-Quantum ZRTP running in 50+ countries under HIPAA and GDPR.</li>
           <li>Built Officetree, a VoIP and SIP calling app with Stripe billing and Apple Pay.</li>
@@ -119,17 +121,17 @@
       </div>
 
       <div class="job">
-        <div class="role">iOS Developer · <span class="co">Elentra Tech</span> <span class="dates">May 2020 — Sep 2021</span></div>
+        <div class="role">iOS Developer, <span class="co">Elentra Tech</span> <span class="dates">May 2020 - Sep 2021</span></div>
         <ul>
           <li>First production role: shipped client apps end to end to the App Store.</li>
         </ul>
         <p class="stack">Swift · UIKit · Core Data · Firebase</p>
       </div>
 
-      <h2 style="margin-top:5.5mm">Highlights</h2>
+      <h2 style="margin-top:5.5mm">Key Achievements</h2>
       <div class="rule"></div>
       <ul>
-        <li><b>20 apps</b> shipped to the App Store for clients in the US, Canada, Ireland, UK, and Australia.</li>
+        <li><b>20+ apps</b> shipped on the App Store and Google Play for clients in the US, Canada, Ireland, UK, and Australia.</li>
         <li><b>Screen Time and Family Controls</b> work across ten apps (nine live on the App Store), with six entitlement approvals from Apple.</li>
         <li>Built and shipped <b>IDVKit</b>, my own open-source iOS KYC SDK. On-device face matching with a local ML model and Apple Vision, plus Core NFC reading of e-Passport identity documents. Runs fully offline with no third-party service.</li>
         <li>Published a <b>243-page book</b> on Apple Books and contribute to <b>SwifterSwift</b>, 14.9K stars.</li>
@@ -140,17 +142,18 @@
       <section>
         <h2>Skills</h2>
         <div class="rule"></div>
-        <div class="sk"><h3>Languages</h3><p>Swift, SwiftUI, UIKit, Objective-C, Kotlin, Flutter (Dart), TypeScript, Go, C++, SQL</p></div>
-        <div class="sk"><h3>Apple Frameworks</h3><p>Screen Time, Family Controls, DeviceActivityMonitor, HealthKit, MapKit, Core NFC, ARKit, CoreML, Vision, AVFoundation, Core Motion, WidgetKit, Live Activities, Core Data</p></div>
+        <div class="sk"><h3>Languages &amp; UI Frameworks</h3><p>Swift, SwiftUI, UIKit, Objective-C, Kotlin, Flutter (Dart), React Native, TypeScript, Go, C++, SQL</p></div>
+        <div class="sk"><h3>Architecture &amp; Testing</h3><p>MVVM, Swift Concurrency (async/await), Combine, XCTest</p></div>
+        <div class="sk"><h3>Apple Frameworks</h3><p>Screen Time, Family Controls, DeviceActivityMonitor, HealthKit, MapKit, Core NFC, ARKit, Core ML, Vision, AVFoundation, Core Motion, WidgetKit, Live Activities, Core Data</p></div>
         <div class="sk"><h3>Payments</h3><p>StoreKit 2, Apple Pay, Tap to Pay, RevenueCat, Superwall, Adapty, Stripe</p></div>
-        <div class="sk"><h3>Backend &amp; AI</h3><p>Supabase, Firebase, PostgreSQL, Neon, Vercel, Next.js, REST, OpenAI, on-device LLMs, RAG</p></div>
-        <div class="sk"><h3>Tooling</h3><p>Claude Code, MCP integrations, Xcode Cloud, Fastlane, TestFlight, Proxyman, Instruments</p></div>
+        <div class="sk"><h3>Backend &amp; AI</h3><p>Supabase, Firebase, PostgreSQL, Neon, Vercel, Next.js, REST, GraphQL, OpenAI, on-device LLMs, RAG</p></div>
+        <div class="sk"><h3>Tooling</h3><p>Git, CI/CD (Xcode Cloud, Fastlane), TestFlight, Instruments, Proxyman, Claude Code, MCP integrations</p></div>
       </section>
 
       <section>
         <h2>Education</h2>
         <div class="rule"></div>
-        <div class="sk"><h3>University of Gujrat</h3><p>Bachelor of Science in Software Engineering<br>2015 — 2019</p></div>
+        <div class="sk"><h3>University of Gujrat</h3><p>Bachelor of Science in Software Engineering<br>2015 - 2019</p></div>
       </section>
 
       <section>
