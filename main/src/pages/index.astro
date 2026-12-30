@@ -196,9 +196,21 @@ const jobs = [
     tags: ['Swift', 'UIKit', 'Core Data', 'Firebase'],
   },
 ];
+
+const testimonialVideo = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'VideoObject',
+  name: 'Ebad Qazi, founder of Ebadah, on working with Muhammad Asad',
+  description:
+    'A 37 second client review from the founder of the Ebadah app, on launching it on iOS and Android with Muhammad Asad.',
+  thumbnailUrl: 'https://asadchattha.com/videos/ebad-qazi-testimonial.jpg',
+  contentUrl: 'https://asadchattha.com/videos/ebad-qazi-testimonial.mp4',
+  uploadDate: '2026-12-30T00:00:00+05:00',
+  duration: 'PT37S',
+});
 ---
 
-<Layout>
+<Layout schema={testimonialVideo}>
   <div class="relative mx-auto min-h-screen max-w-screen-xl px-6 py-12 font-sans md:px-12 md:py-16 lg:py-0">
     <div class="lg:flex lg:justify-between lg:gap-4">
 
@@ -298,8 +310,13 @@ const jobs = [
           </ul>
           <div class="space-y-5">
             <figure class="border-l-2 border-teal-300/40 pl-5">
-              <blockquote class="text-sm leading-relaxed text-slate-300">“As a founder who understands tech at a high level but isn’t a developer, I needed someone I could fully trust with the build, and Asad handled everything on both the iOS and Android versions.”</blockquote>
-              <figcaption class="mt-2 text-xs text-slate-500">Ebad Qazi, founder of Ebadah · <a class="font-medium text-slate-200 hover:text-teal-300 focus-visible:text-teal-300" href="https://www.linkedin.com/feed/update/urn:li:activity:7528954842053226496/" target="_blank" rel="noreferrer noopener">LinkedIn post</a></figcaption>
+              <div class="flex flex-col gap-5 sm:flex-row sm:items-center">
+                <video class="aspect-[9/16] w-full max-w-[220px] shrink-0 rounded-lg border border-slate-700/60 bg-slate-800 sm:w-[200px]" controls playsinline preload="none" width="720" height="1280" poster="/videos/ebad-qazi-testimonial.jpg" src="/videos/ebad-qazi-testimonial.mp4" aria-label="Video review from Ebad Qazi, founder of Ebadah, 37 seconds, with captions"></video>
+                <div>
+                  <blockquote class="text-sm leading-relaxed text-slate-300">“As a founder who understands tech at a high level but isn’t a developer, I needed someone I could fully trust with the build, and Asad handled everything on both the iOS and Android versions.”</blockquote>
+                  <figcaption class="mt-2 text-xs text-slate-500">Ebad Qazi, founder of Ebadah · <a class="font-medium text-slate-200 hover:text-teal-300 focus-visible:text-teal-300" href="https://www.linkedin.com/feed/update/urn:li:activity:7528954842053226496/" target="_blank" rel="noreferrer noopener">LinkedIn post</a></figcaption>
+                </div>
+              </div>
             </figure>
             <figure class="border-l-2 border-teal-300/40 pl-5">
               <blockquote class="text-sm leading-relaxed text-slate-300">“His technical skills are genuinely impressive. He fixed a bug that I could not work out or vibe code my way through, and his changes got my app over the line.”</blockquote>

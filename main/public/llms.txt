@@ -64,6 +64,11 @@ Not one niche. The work spans:
 
 Full list: https://asadchattha.com/archive/
 
+## Client review on video
+
+Ebad Qazi, founder of Ebadah, 37 seconds:
+https://asadchattha.com/videos/ebad-qazi-testimonial.mp4
+
 ## Beyond shipping apps
 
 - Author of *iOS Development using UIKit*, 243 pages, Apple Books
