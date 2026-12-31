@@ -97,7 +97,7 @@ Screen Time (Family Controls, ManagedSettings, DeviceActivityMonitor)
 **Languages** Swift · Objective-C · Kotlin (secondary)
 **UI** SwiftUI · UIKit · WidgetKit · Live Activities · ARKit
 **Apple frameworks** Family Controls · ManagedSettings · DeviceActivityMonitor ·
-HealthKit · StoreKit 2 · MapKit · CoreLocation · Core NFC · Core ML · Vision ·
+HealthKit · StoreKit 2 · MapKit · CoreLocation · PassKit (Apple Wallet) · Core NFC · Core ML · Vision ·
 Core Data · Combine · CallKit · AVFoundation
 **Payments** RevenueCat · Superwall · Adapty · Apple Pay · Stripe
 **Backend and data** Firebase · Supabase · GraphQL · SQLite · Railway

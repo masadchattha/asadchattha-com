@@ -24,7 +24,7 @@ Not one niche. The work spans:
 - **Health and fitness**: HealthKit, Apple Watch, workout and habit engines. Details:
   https://asadchattha.com/healthkit-ios-developer/
 - **Payments**: StoreKit 2, RevenueCat, Superwall, Adapty, Apple Pay, Stripe,
-  Tap to Pay, subscription paywalls that reconcile against the receipt. Details:
+  Tap to Pay, Apple Wallet passes, subscription paywalls that reconcile against the receipt. Details:
   https://asadchattha.com/fintech-ios-developer/
 - **Offline mapping**: MapKit and CoreLocation, cached tiles serving 130,000+
   trails where there is no signal (HiiKER)
