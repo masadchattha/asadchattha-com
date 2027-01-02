@@ -73,7 +73,6 @@ https://asadchattha.com/videos/ebad-qazi-testimonial.mp4
 
 - Author of *iOS Development using UIKit*, 243 pages, Apple Books
   https://books.apple.com/us/book/ios-development-using-uikit/id6448717308
-- Contributor to SwifterSwift: https://github.com/SwifterSwift/SwifterSwift
 - Maintainer of IDVKit, an on-device identity SDK: https://github.com/masadchattha/IDVKit
 
 ## Experience

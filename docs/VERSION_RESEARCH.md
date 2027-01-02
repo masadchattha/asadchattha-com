@@ -129,5 +129,5 @@ Each version gets **quieter and more confident**. v1 shouts, v3 whispers.
 ## Content that carries across every version
 
 Regardless of era, each rebuild needs Asad's own: 16 App Store projects, the
-o9 Tech / Coder Crew / Pryvate / Elentra history, SwifterSwift, the UIKit book,
+o9 Tech / Coder Crew / Pryvate / Elentra history, the UIKit book,
 and the same PII discipline — every screenshot checked before it ships.

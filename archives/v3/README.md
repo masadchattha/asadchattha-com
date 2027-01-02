@@ -105,7 +105,7 @@ Every fact comes from `docs/CONTENT.md`. Nothing is invented.
 
 - **intro** — `Hello! 👋` / `I'm Muhammad Asad, a senior iOS engineer …  👨‍💻` /
   `Get in touch 👉 m.asad.chatthaa@gmail.com`
-- **background** — bio, book, SwifterSwift, IDVKit, and the relocation status badge
+- **background** — bio, book, IDVKit, and the relocation status badge
 - **skills** — Languages / UI / Apple frameworks / Tools, mapped off CONTENT.md's
   skill block. The original's fourth column is "Design"; there is no design
   column here because Asad is not a designer.
@@ -115,7 +115,7 @@ Every fact comes from `docs/CONTENT.md`. Nothing is invented.
   Apple Watch, not a third phone: the watch is the part of HiiKER that earns the
   "works where the signal does not" claim, and it reads as a platform rather
   than as three screenshots.
-- **other-projects** — the remaining 13 apps plus the book and SwifterSwift.
+- **other-projects** — the remaining 13 apps plus the book.
   Votari sits here now that Shelly has taken its place in the featured row.
 
 Positioning is deliberately BROAD. Screen Time is one niche among many — health,

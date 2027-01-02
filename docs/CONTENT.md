@@ -45,8 +45,6 @@ Use **X**, never the Twitter bird. WhatsApp uses the short-link, never `wa.me/<n
 
 - **Published author** — *iOS Development using UIKit*, 243 pages, Apple Books, May 2023
   https://books.apple.com/us/book/ios-development-using-uikit/id6448717308
-- **Open source** — contributor to SwifterSwift (14K+ stars)
-  https://github.com/SwifterSwift/SwifterSwift
 - **IDVKit** — his own open-source on-device identity SDK
   https://github.com/masadchattha/IDVKit
 - Family Controls entitlement approved by Apple across six apps
