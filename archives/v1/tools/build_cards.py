@@ -214,15 +214,16 @@ P = os.path.expanduser('~/Documents/Development/Websites/asadchattha-com/main/pu
 # keyed out. Anything already sitting on its own gradient cannot be keyed and
 # belongs in PLACEHOLDERS until a proper mockup exists.
 T = os.path.expanduser('~/Documents/Career/Other Docs/Mocks')
+A = os.path.expanduser('~/Me/Future/About_Me/Profile_Backups/Upwork_Portfolio_Assets_2026-12-30/src')
 F = os.path.expanduser('~/Documents/Business/Freelancer.com/Mocups')
 U = os.path.expanduser('~/Documents/Business/upwork/Mockups')
 
 # 1st choice: true transparent device PNGs. Nothing to key, nothing to guess.
 # Screens are listed in the order they appear on the card, left to right.
 TRANSPARENT = [
-    ('card-athanify.png', [f'{T}/Athanify/qibla-ar.png',
-                           f'{T}/Athanify/makkah-hero-light.png',
-                           f'{T}/Athanify/sleep-stories-1.png']),
+    ('card-athanify.png', [f'{A}/framed_qibla.png',
+                           f'{A}/framed_home.png',
+                           f'{A}/framed_block.png']),
     ('card-shelly.png',   [f'{T}/(Shelby) apple-iphone-15-pro-max-white-titanium-mockup/IMG_9914-portrait.png',
                            f'{T}/(Shelby) apple-iphone-15-pro-max-white-titanium-mockup/IMG_9915-portrait.png',
                            f'{T}/(Shelby) apple-iphone-15-pro-max-white-titanium-mockup/IMG_9916-portrait.png']),

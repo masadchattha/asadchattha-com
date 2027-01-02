@@ -52,6 +52,7 @@ DEVICE_H = 900
 DEVICE_FRAC = 0.613
 
 T = os.path.expanduser('~/Documents/Career/Other Docs/Mocks')
+A = os.path.expanduser('~/Me/Future/About_Me/Profile_Backups/Upwork_Portfolio_Assets_2026-12-30/src')
 F = os.path.expanduser('~/Documents/Business/Freelancer.com/Mocups')
 SRC = os.path.join(V1, 'img', 'src')          # the PII-redacted copies
 
@@ -60,9 +61,9 @@ SRC = os.path.join(V1, 'img', 'src')          # the PII-redacted copies
 # ground a near-white app screen collapses into the page and only the rim reads.
 PROJECTS = {
     'athanify': [
-        f'{T}/Athanify/qibla-ar.png',
-        f'{T}/Athanify/makkah-hero-light.png',
-        f'{T}/Athanify/sleep-stories-1.png',
+        f'{A}/framed_qibla.png',
+        f'{A}/framed_home.png',
+        f'{A}/framed_block.png',
     ],
     'shelly': [
         f'{T}/(Shelby) apple-iphone-15-pro-max-white-titanium-mockup/IMG_9914-portrait.png',

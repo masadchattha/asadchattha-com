@@ -48,6 +48,7 @@ QUALITY = 82         # WebP, alpha preserved
 OUT_ROOT = 'img/portfolio'
 
 T = os.path.expanduser('~/Documents/Career/Other Docs/Mocks')
+A = os.path.expanduser('~/Me/Future/About_Me/Profile_Backups/Upwork_Portfolio_Assets_2026-12-30/src')
 F = os.path.expanduser('~/Documents/Business/Freelancer.com/Mocups')
 U = os.path.expanduser('~/Documents/Business/upwork/Mockups')
 V1SRC = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
@@ -68,10 +69,10 @@ REDACTED = {
 # tags in index.html, so a row can be re-sequenced without rebuilding artwork.
 PROJECTS = [
     ('athanify', [
-        f'{T}/Athanify/qibla-ar.png',
-        f'{T}/Athanify/makkah-hero-light.png',
-        f'{T}/Athanify/sleep-stories-1.png',
-        f'{T}/Athanify/(4-last) screen-time-2.png',
+        f'{A}/framed_qibla.png',
+        f'{A}/framed_home.png',
+        f'{A}/framed_sleep.png',
+        f'{A}/framed_block.png',
     ]),
     ('shelly', [
         f'{T}/(Shelby) apple-iphone-15-pro-max-white-titanium-mockup/IMG_9914-portrait.png',
